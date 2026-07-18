@@ -1,0 +1,62 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.hp_bar",
+        "texture_width": 128,
+        "texture_height": 32,
+        "visible_bounds_width": 2,
+        "visible_bounds_height": 1.0,
+        "visible_bounds_offset": [0, 0, 0]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [0, 0, 0]
+        },
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [0, 0, 0]
+        },
+        {
+          "name": "hp_bar_bg",
+          "parent": "body",
+          "pivot": [0, 0, 0],
+          "cubes": [
+            {
+              "origin": [-8, 24, 0.1],
+              "size": [16, 2, 0.05],
+              "uv": [0, 0]
+            }
+          ]
+        },
+        {
+          "name": "hp_bar_fill",
+          "parent": "body",
+          "pivot": [0, 0, 0],
+          "cubes": [
+            {
+              "origin": [-7.5, 24.25, 0.15],
+              "size": [15, 1.5, 0.05],
+              "uv": [0, 4]
+            }
+          ]
+        },
+        {
+          "name": "hp_bar_overlay",
+          "parent": "body",
+          "pivot": [0, 0, 0],
+          "cubes": [
+            {
+              "origin": [-8, 24, 0.2],
+              "size": [16, 0.7, 0.05],
+              "uv": [0, 8]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

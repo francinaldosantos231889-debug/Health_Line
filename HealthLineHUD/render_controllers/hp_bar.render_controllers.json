@@ -1,0 +1,18 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.hp_bar": {
+      "geometry": "Geometry.hp_bar",
+      "materials": [{ "*": "Material.hp_bar" }],
+      "textures": [
+        "Texture.hp_bar_bg",
+        "Texture.hp_bar_fill",
+        "Texture.hp_bar_overlay"
+      ],
+      "part_visibility": [
+        { "hp_bar_fill": "q.health > 0.0" },
+        { "hp_bar_overlay": "q.health > 0.0" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Português (Brasil)",
+    "locale": "pt_BR",
+    "strings": {
+      "pack.name": "HealthLineHUD",
+      "pack.description": "Adiciona barra de HP com gradiente (verde→amarelo→vermelho) acima da cabeça de mobs no Minecraft Bedrock. Funciona em singleplayer e multiplayer."
+    }
+  },
+  {
+    "name": "English (US)",
+    "locale": "en_US",
+    "strings": {
+      "pack.name": "HealthLineHUD",
+      "pack.description": "Adds a gradient HP bar (green→yellow→red) above mob heads in Minecraft Bedrock. Works in singleplayer and multiplayer."
+    }
+  }
+]

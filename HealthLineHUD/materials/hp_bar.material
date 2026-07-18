@@ -1,0 +1,17 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:material": {
+    "render_method": "blend",
+    "textures": {
+      "color": "textures/entity/hp_bar_fill",
+      "alpha": "textures/entity/hp_bar_fill"
+    },
+    "states": {
+      "blend": {
+        "srcFactor": "src_alpha",
+        "dstFactor": "one_minus_src_alpha",
+        "cullFace": false
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "minecraft:skeleton_horse",
+      "min_engine_version": "1.8.0",
+      "materials": {
+        "default": "skeleton_horse",
+        "hp_bar": "hp_bar"
+      },
+      "textures": {
+        "default": "textures/entity/skeleton_horse",
+        "hp_bar_bg": "textures/entity/hp_bar_bg",
+        "hp_bar_fill": "textures/entity/hp_bar_fill",
+        "hp_bar_overlay": "textures/entity/hp_bar_overlay"
+      },
+      "geometry": {
+        "default": "geometry.quadruped",
+        "hp_bar": "geometry.hp_bar"
+      },
+      "animations": {
+        "hp_bar_anim": "animation.hp_bar.health_scale"
+      },
+      "scripts": {
+        "pre_animation": [
+          "v.health_ratio = (q.health / q.max_health) < 0 ? 0 : (q.health / q.max_health);",
+          "v.is_hurt = q.health < q.max_health;"
+        ],
+        "animate": [
+          {
+            "hp_bar_anim": "1.0"
+          }
+        ]
+      },
+      "render_controllers": [
+        {
+          "controller.render.hp_bar": "q.is_alive && !q.is_in_ui"
+        }
+      ],
+      "enable_attachables": true
+    }
+  }
+}
